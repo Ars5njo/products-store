@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="products_list" type="id" />
+    <item name="products_progress" type="id" />
+    <item name="products_status" type="id" />
+    <item name="products_retry_button" type="id" />
+    <item name="product_detail_content" type="id" />
+    <item name="product_detail_image" type="id" />
+    <item name="product_detail_progress" type="id" />
+    <item name="product_detail_error" type="id" />
+    <item name="product_detail_retry_button" type="id" />
+    <item name="cart_list" type="id" />
+    <item name="cart_empty_text" type="id" />
+    <item name="cart_purchase_reminder_checkbox" type="id" />
+    <item name="cart_clear_button" type="id" />
+    <item name="network_offline_banner" type="id" />
+</resources>
